@@ -35,8 +35,8 @@ RPM distros:
 
 If you prefer to compile your own binaries then you need development packages:
 
-> sudo apt-get install qt4-qmake libqt4-dev build-essential libboost-dev libboost-system-dev \
-    libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev \
+> sudo apt-get install qt4-qmake libqt4-dev build-essential libboost-dev libboost-system-dev 
+    libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev 
     libssl-dev libdb++-dev libminiupnpc-dev
 
 And git as well, of course:
