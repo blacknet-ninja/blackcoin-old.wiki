@@ -1,11 +1,14 @@
-### What’s the Difference between NovaCoin and PPCoin?
+### What’s the major differences between NovaCoin and PPCoin?
 
-* NovaCoin uses slightly different emission model.
-* NovaCoin uses scrypt hashing function for Proof-Of-Work.
-* NovaCoin uses the both Proof-of-Work and Proof-of-Stake for chain trust score computation.
+Just like PPCoin, Novacoin uses Bitcoin as the code base. But there are some differences, of course.
+
+* Novacoin uses newer version of bitcoin as the base.
+* NovaCoin has a slightly different emission model (floating proof-of-stake ROI, for example).
+* NovaCoin uses scrypt hashing function for proof-of-work.
+* NovaCoin uses the both proof-of-work and proof-of-stake for chain trust score computation.
 * NovaCoin implements BIP34, some other changes will be applied in the nearest future.
-* NovaCoin uses separated target limits for Proof-Of-Stake and Proof-Of-Work.
-* New has no Proof-of-Work block signatures.
+* NovaCoin has separated target limits for proof-of-work and proof-of-stake.
+* New has no proof-of-work block signatures.
 
 ### What could you say about NovaCoin emission model?
 
@@ -16,7 +19,7 @@ It’s quite simple. There are two types of blocks, Proof-of-Work and Proof-of-S
 
 ### What’s Stake or Proof-of-Stake?
 
-Stake/Proof-of-Stake is term referring to the use of currency itself (ownership) to achieve certain goals. In NovaCoin proof-of-stake is used to provide minting and transaction processing in place of proof-of-work. Please refer to our design paper for details of this approach and our implementation.
+Stake/Proof-of-Stake is term referring to the use of currency itself (ownership) to achieve certain goals. In NovaCoin proof-of-stake is used to provide minting and transaction processing on a par with proof-of-work. 
 
 The ‘stake’ field in the getinfo output shows the currency amount you currently staked to protect the network. This amount is subject to the holding period of 520-block maturity window before you can use it again (it would return to your balance once matured).
 
@@ -28,7 +31,7 @@ Currently proof-of-work remains the most practical way of providing initial mint
 
 ### Why do you need central checkpointing?
 
-It’s main purpose now is to defend the network during the initial growth period and help ensure a smooth upgrade path if critical vulnerability is found. We are confident that central checkpointing can now be gradually weakened and eventually removed to achieve similar decentralization level of Bitcoin as the novacoin network matures. Users are able to ignore broadcasted checkpointing by using -cppolicy option, if they wish.
+We don't need it, actually. It’s main purpose is provide additional protection for the network during the initial growth period and help ensure a smooth upgrade path if critical vulnerability is found. We are confident that central checkpointing can now be gradually weakened and eventually removed to achieve similar decentralization level of Bitcoin as the Novacoin network matures. Users are able to ignore broadcasted checkpointing by using -cppolicy option, if they wish.
 
 ### When can I start generating Proof-of-Stake blocks?
 
