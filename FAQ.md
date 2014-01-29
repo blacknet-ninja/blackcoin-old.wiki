@@ -13,7 +13,7 @@ We can say definitely, that:
 
 ### What could you say about NovaCoin emission model?
 
-It’s quite simple. There are two types of blocks, Proof-of-Work and Proof-of-Stake. Each makes contribution into existent coins volume.
+It’s quite simple. There are two types of blocks, proof-of-work and proof-of-stake. Each makes contribution into existent coins volume.
 
 ##### Proof-of-Work
 Block reward can be calculated using formula 
@@ -56,7 +56,7 @@ Yes. Encrypted wallet is supported but there is some difference from Bitcoin. If
 
 ### Is there a cap on total money supply like Bitcoin’s 21 million?
 
-There is no hard cap other than a 2 billion coin max put into the code for now. But that should not be interpreted as an approachable cap, as it might never get anywhere close to that. It should not be considered a hard cap either as it may get lifted but that’s likely not needed in a very very long time. Due to the nature of the mint rate design it’s not possible to predict a final limit as it depends heavily on market participation, as well as the influences between proof-of-stake minting and fee destruction (there may not even be a mathematical limit if minting continues to outpace fee destruction). What we do know is that the proof-of-work minting would slow down exponentially according to Moore’s Law (we are aware that Moore’s Law eventually would stop to apply), and proof-of-stake minting introduces 1% annual inflation in the future (but it starts from higher values). So generally speaking it is still a very low future-inflation design comparable to Bitcoin.
+There is no hard cap other than a 2 billion coin max put into the code for now. But that should not be interpreted as an approachable cap, as it might never get anywhere close to that. It should not be considered a hard cap either as it may get lifted but that’s likely not needed in a very very long time. Due to the nature of the mint rate design it’s not possible to predict a final limit as it depends heavily on market participation, as well as the influences between proof-of-stake minting and fee destruction (there may not even be a mathematical limit if minting continues to outpace fee destruction). What we do know is that the proof-of-work minting would slow down according to Moore’s Law (we are aware that Moore’s Law eventually would stop to apply), and proof-of-stake minting introduces 1% annual inflation in the future (but it starts from higher values). So generally speaking it is still a very low future-inflation design comparable to Bitcoin.
 
 ### How do I generate a vanity address containing some pattern like in a bitcoin vanity address?
 
