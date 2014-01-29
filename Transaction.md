@@ -28,7 +28,7 @@ This transactions are used to provide a suitable proof for [[proof-of-stake]] bl
 ##### General format of a transaction
 
 Field | Description | sizeof
---------------------------
+------|--------------|------
 Version | currently 1 | 4
 Inputs count | variable int | 1 - 9 bytes
 Inputs array | Inputs array or coinbase property | inputs set size
