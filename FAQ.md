@@ -5,11 +5,11 @@ Though Novacoin is similar to PPCoin in some things but it's a project with own 
 We can say definitely, that:
 
 * Novacoin uses newer version of bitcoin as the base.
-* NovaCoin has a different emission model (floating proof-of-stake ROI).
+* NovaCoin has a different emission model (floating reward per coin-year).
 * NovaCoin uses scrypt hashing function for proof-of-work.
 * NovaCoin uses the both proof-of-work and proof-of-stake for chain trust score computation.
 * NovaCoin has separated target limits for proof-of-work and proof-of-stake.
-* New has no proof-of-work block signatures.
+* NovaCoin has no proof-of-work block signatures.
 
 ### What could you say about NovaCoin emission model?
 
@@ -28,11 +28,11 @@ nRewardCoinYear = 1 / (nMaxPoSTarget / nCurrentPoSTarget) ^ (1/3)
 ```
 In other words, the interest starts from 100% per year and cut a half every 8x multiply of difficulty.
 
-### What’s Stake or Proof-of-Stake?
+### What’s proof-of-stake?
 
-Stake/Proof-of-Stake is term referring to the use of currency itself (ownership) to achieve certain goals. In NovaCoin proof-of-stake is used to provide minting and transaction processing on a par with proof-of-work. 
+Proof-of-stake is term referring to the use of currency itself (ownership) to achieve certain goals. In NovaCoin [[proof-of-stake]] is used to provide minting and transaction processing on a par with [[proof-of-work]]. 
 
-The ‘stake’ field in the getinfo output shows the currency amount you currently staked to protect the network. This amount is subject to the holding period of 520-block maturity window before you can use it again (it would return to your balance once matured).
+The "stake" property in the getinfo output shows the currency amount you currently used to protect the network. This amount is subject to the holding period of 520-block maturity window before you can use it again (it would return to your balance once matured).
 
 ### How is it energy-efficient when there is still mining?
 
@@ -44,11 +44,11 @@ Currently proof-of-work remains the most practical way of providing initial mint
 
 We don't need it, actually. It’s main purpose is provide additional protection for the network during the initial growth period and help ensure a smooth upgrade path if critical vulnerability is found. We are confident that central checkpointing can now be gradually weakened and eventually removed to achieve similar decentralization level of Bitcoin as the Novacoin network matures. Users are able to ignore broadcasted checkpointing by using -cppolicy option, if they wish.
 
-### When can I start generating Proof-of-Stake blocks?
+### When can I start generating proof-of-stake blocks?
 
-After 30 days the network would start seeing proof-of-stake blocks. If you have balance novacoind would automatically try to generate stake for you. If you find a stake the reward is calculated using current proof-of-stake difficulty and coin-years amount consumed. The reward amount is added to your stake amount and is shown together in the ‘stake’ field of getinfo output.
+If you have balance then novacoind would automatically try to generate stake for you. If you find a stake the reward is calculated using current [[proof-of-stake]] difficulty and [[coin-years]] amount consumed. The reward amount is added to your stake amount and is shown together in the "stake" field of getinfo output.
 
-Because stake is withheld from spending for 520 blocks, if you do need to keep your balance around to be spent soon we provided a configuration option ‘reservebalance’ to help you keep your balance from being used by stake. You can add a line ‘reservebalance=10000′ to novacoin.conf and restart your novacoind. This way novacoind would try to keep your balance above 10000 coins when generating stakes.
+Because stake is withheld from spending for 520 blocks, if you do need to keep your balance around to be spent soon we provided a configuration option "reservebalance" to help you keep your balance from being used by stake. You can add a line "reservebalance=10000" to novacoin.conf and restart your novacoind. This way novacoind would try to keep your balance above 10000 coins when generating stakes.
 
 ### Can I use encrypted wallet?
 
