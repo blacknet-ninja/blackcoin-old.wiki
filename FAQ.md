@@ -19,7 +19,7 @@ Block reward can be calculated using formula
 ```
 nBlockReward = 100 / (nMaxTarget / nCurrentTarget) ^ (1/6)
 ```
-This means, that reward cut a half every 64x multiply of difficulty.
+This means, that reward starts from 100 coins and cut in a half every 64x multiply of difficulty.
 ##### Proof-of-Stake 
 Block reward based on CoinAge parameter and Proof-of-Stake difficulty. Interest can be calculated using formula 
 ```
