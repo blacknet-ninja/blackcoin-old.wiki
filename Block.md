@@ -8,5 +8,5 @@ Magic number | Always 0xE5E9E8E4 |4
 Block size | Number of bytes following up to end of block | 4
 Block header | Consists of [[6 items|Block header]] | 80
 Transactions count | Variable integer (VarInt) | 1 - 9
-Transactions set | List of transactions | Transactions size
+Transactions set | List of [[transactions]] | Transactions size
 Header signature | Signature for [[proof-of-stake]] is placed here. |  <= 72
