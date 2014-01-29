@@ -34,4 +34,4 @@ Inputs count | variable int | 1 - 9
 Inputs array | Inputs array or coinbase property | inputs set size
 Outputs count | variable int | 1 - 9
 Outputs array | Array of output structures | outputs set size
-Lock time | block height or timestamp when transaction is final | 4 bytes
+Lock time | block height or timestamp when transaction is final | 4
