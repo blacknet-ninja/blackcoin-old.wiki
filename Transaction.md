@@ -23,7 +23,7 @@ Besides that, coinbase transactions are alowed to use the NULL destination type.
 This transactions are used to provide a suitable proof for [[proof-of-stake]] block header. This type is  similar to user transactions, but with some differences.
 
 * First input of this transaction is required to satisfy a current proof-of-stake difficulty. 
-* It's allowed to generate new coins through paying negative fee.
+* It's allowed to generate new coins through paying a negative fee.
 * A destination of the second output must be Pay-to-Pubkey.
 
 ##### General format of a transaction
