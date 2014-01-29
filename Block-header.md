@@ -1,4 +1,4 @@
-The block header is a metadata structure which is used to link blocks in the blockchain. Each block header is required to satisfy the claimed proof.
+The block header is a metadata structure which is used to link blocks in the blockchain. 
 
 Block header has a size of 80 bytes and consists of 6 fields:
 
@@ -11,3 +11,4 @@ nTime | unsigned int | 4 | Block header unix timestamp | Every few seconds for p
 nBits | unsigned int | 4 | Compact representation of claimed proof difficulty | The difficulty is adjusted
 nNonce | unsigned int | 4 | Attempts counter for [[proof-of-work]] | New proof-of-work hash tried, or never with [[proof-of-stake]]
 
+Each block header is required to satisfy the claimed [[proof|Mining-and-blockchain]].
