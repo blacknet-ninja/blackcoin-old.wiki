@@ -14,7 +14,8 @@ There are three destination types allowed for user and coinbase transactions:
 
 * Public key (Pay-to-Pubkey);
 * Public key hash (Pay-to-PubkeyHash);
-* Script hash (Pay-to-ScriptHash).
+* Script hash (Pay-to-ScriptHash);
+* Non-standard script.
 
 Besides that, coinbase transactions are alowed to use the NULL destination type.
 
