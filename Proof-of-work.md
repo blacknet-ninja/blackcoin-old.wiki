@@ -14,4 +14,4 @@ Difficulty 1.0 is represented by
 ```
  value of target. So, to get a successful proof of work we need to perform ```0xFFFFFFFFFFFFFFFF / 0x00000000FFFFFFFF``` or ~ ```4294967297``` attempts. 
 
-So, at difficulty 360 we need ~ ```360 * 4294967297``` or 1546188226920 attempts. if you have 1 MH/s or 1000000 hashes per second then you will be able to scan such amount of hashes within ```1546188226920 / 1000000``` = ```1546188``` seconds or ```1546188 / 86400``` = ```17,89``` days.
+So, at difficulty 360 we need ~ ```360 * 4294967297``` or 1546188226920 attempts. If you have 1 MH/s or 1000000 hashes per second then you will be able to scan such amount of hashes within ```1546188226920 / 1000000``` = ```1546188``` seconds or ```1546188 / 86400``` = ```17,89``` days.
