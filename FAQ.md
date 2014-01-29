@@ -50,8 +50,9 @@ There is no hard cap other than a 2 billion coin max put into the code for now. 
 ### How do I generate a vanity address containing some pattern like in a bitcoin vanity address?
 
 (courtesy of dreamwatcher)
+```
 vanitygen -X 8 <pattern>
-
+```
 Once the key is generated you can use
 novacoind importprivkey <privkey>
 to import it into your wallet.
