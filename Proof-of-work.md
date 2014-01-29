@@ -6,7 +6,7 @@ Novacoin uses the [hashcash](http://en.wikipedia.org/wiki/Hashcash) method to pr
 
 No-one can say exactly. But there is an estimation of how long it **might** take.
 
-Imagine that you have a hardware with 1 MH/s hashing speed. Let's estimate how much time the generation of proof-of-work will take from you in average at the current Novacoin proof-of-work difficulty.
+Imagine that you have a hardware with 1 MH/s hashing speed. Let's estimate how much time the generation of proof-of-work will take from you in average, with a current Novacoin proof-of-work difficulty.
 
 Difficulty 1.0 is represented by 
 ```
