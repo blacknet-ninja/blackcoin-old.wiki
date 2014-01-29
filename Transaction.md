@@ -29,7 +29,8 @@ This transactions are used to provide a suitable proof for [[proof-of-stake]] bl
 
 Field | Description | sizeof
 ------|--------------|------
-Version | currently 1 | 4
+Version | Currently 1 | 4
+Timestamp | Transaction timestamp | 4
 Inputs count | variable int | 1 - 9
 Inputs array | Inputs array or coinbase property | inputs set size
 Outputs count | variable int | 1 - 9
