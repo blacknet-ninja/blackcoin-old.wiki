@@ -30,8 +30,8 @@ This transactions are used to provide a suitable proof for [[proof-of-stake]] bl
 Field | Description | sizeof
 ------|--------------|------
 Version | currently 1 | 4
-Inputs count | variable int | 1 - 9 bytes
+Inputs count | variable int | 1 - 9
 Inputs array | Inputs array or coinbase property | inputs set size
-Outputs count | variable int | 1 - 9 bytes
+Outputs count | variable int | 1 - 9
 Outputs array | Array of output structures | outputs set size
-Lock time | if non-zero and sequence numbers are < 0xFFFFFFFF: block height or timestamp when transaction is final | 4 bytes
+Lock time | block height or timestamp when transaction is final | 4 bytes
