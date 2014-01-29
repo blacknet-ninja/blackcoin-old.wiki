@@ -1,12 +1,13 @@
 ### What’s the major differences between NovaCoin and PPCoin?
 
-Just like PPCoin, Novacoin uses Bitcoin as the code base. But there are some differences, of course.
+Though Novacoin is similar to PPCoin in some things but it's independent project with own ideology and codebase, that's why it's hard to perform such comparison.
+
+We can say definitely, that:
 
 * Novacoin uses newer version of bitcoin as the base.
-* NovaCoin has a slightly different emission model (floating proof-of-stake ROI, for example).
+* NovaCoin has a different emission model (floating proof-of-stake ROI).
 * NovaCoin uses scrypt hashing function for proof-of-work.
 * NovaCoin uses the both proof-of-work and proof-of-stake for chain trust score computation.
-* NovaCoin implements BIP34, some other changes will be applied in the nearest future.
 * NovaCoin has separated target limits for proof-of-work and proof-of-stake.
 * New has no proof-of-work block signatures.
 
