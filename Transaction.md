@@ -27,12 +27,12 @@ This transactions are used to provide a suitable proof for [[proof-of-stake]] bl
 
 ##### General format of a transaction
 
-Field | Description | sizeof
-------|--------------|------
-Version | Currently 1 | 4
-Timestamp | Transaction timestamp | 4
-Inputs count | variable int | 1 - 9
-Inputs array | Inputs array or coinbase property | inputs set size
-Outputs count | variable int | 1 - 9
-Outputs array | Array of output structures | outputs set size
-Lock time | block height or timestamp when transaction is final | 4
+Field | Type | sizeof | Description
+------|------|--------|--------------
+Version | unsigned int | 4 | Currently 1
+Timestamp | unsigned int | 4 | Transaction timestamp
+Inputs count | variable int | 1 - 9 | -
+Inputs array | TxIn[] | inputs set size | Inputs array or coinbase property
+Outputs count | variable int | 1 - 9 | -
+Outputs array | TxOut[] | outputs set size | Array of output structures
+Lock time  | unsigned int | 4 | block height or timestamp when transaction is final
