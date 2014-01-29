@@ -2,7 +2,7 @@ The block header is a metadata structure which is used to link blocks in the blo
 
 Block header has a size of 80 bytes and consists of 6 fields:
 
- Field | Type | Size | Description | Updated when
+ Field | Type | sizeof | Description | Updated when
 -------|------|-------------|------|------ 
 nVersion | unsigned int | 4 | Block header version | You upgrade the software and it specifies a new version	
 hashPrevBlock | unsigned char[] | 32 | Previous block header hash, used to link block headers into [list](http://en.wikipedia.org/wiki/Linked_list) | New [[block]] is accepted
