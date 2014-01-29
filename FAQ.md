@@ -14,8 +14,18 @@ Just like PPCoin, Novacoin uses Bitcoin as the code base. But there are some dif
 
 It’s quite simple. There are two types of blocks, Proof-of-Work and Proof-of-Stake. Each makes contribution into existent coins volume.
 
-* Proof-of-Work block reward can be calculated using formula nBlockReward = 100 / (nMaxTarget / nCurrentTarget) ^ (1/6). It means, that reward cut a half every 64x multiply of difficulty.
-* Proof-of-Stake block reward based on CoinAge parameter and Proof-of-Stake difficulty. Interest can be calculated using formula nRewardCoinYear = 1 / (nMaxPoSTarget / nCurrentPoSTarget) ^ (1/3). It means, that interest starts from 100% per year and cut a half every 8x multiply of difficulty.
+##### Proof-of-Work
+Block reward can be calculated using formula 
+```
+nBlockReward = 100 / (nMaxTarget / nCurrentTarget) ^ (1/6)
+```
+This means, that reward cut a half every 64x multiply of difficulty.
+##### Proof-of-Stake 
+Block reward based on CoinAge parameter and Proof-of-Stake difficulty. Interest can be calculated using formula 
+```
+nRewardCoinYear = 1 / (nMaxPoSTarget / nCurrentPoSTarget) ^ (1/3)
+```
+In other words, the interest starts from 100% per year and cut a half every 8x multiply of difficulty.
 
 ### What’s Stake or Proof-of-Stake?
 
