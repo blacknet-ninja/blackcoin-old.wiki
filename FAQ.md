@@ -1,6 +1,6 @@
 ### What’s the major differences between NovaCoin and PPCoin?
 
-Though Novacoin is similar to PPCoin in some things but it's independent project with own ideology and codebase, that's why it's hard to perform such comparison.
+Though Novacoin is similar to PPCoin in some things but it's a project with own ideology and independent codebase, that's why it's hard to perform such comparison.
 
 We can say definitely, that:
 
