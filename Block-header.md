@@ -9,5 +9,5 @@ hashPrevBlock | unsigned char[] | 32 | Previous block hash, used to link block h
 hashMerkleRoot | unsigned char[] | 32 | [Merkle tree](http://en.wikipedia.org/wiki/Merkle_tree) hash, used to link block header and block contents | Transactions pool is updated
 nTime | unsigned int | 4 | Block header unix timestamp | Every few seconds for proof-of-work, every successful attempt for proof-of-stake
 nBits | unsigned int | 4 | Compact representation of claimed proof difficulty | The difficulty is adjusted
-nNonce | unsigned int | 4 | Attempts counter for [[proof-of-work]] or 0 for [[proof-of-stake]]
+nNonce | unsigned int | 4 | Attempts counter for [[proof-of-work]] || New proof-of-work hash tried, or never with [[proof-of-stake]]
 
