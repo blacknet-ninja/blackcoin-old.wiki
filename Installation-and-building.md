@@ -49,12 +49,13 @@ After installation completed you can clone Novacoin repository
 
 and finally, build your client
 
-> cd novacoin
-> qmake RELEASE=1 USE_UPNP=1 USE_O3=1
-> make
-> cd src
-> make -f makefile.unix USE_UPNP=1 STATIC=1 USE_O3=1
-
+```
+ cd novacoin
+ qmake RELEASE=1 USE_UPNP=1 USE_O3=1
+ make
+ cd src
+ make -f makefile.unix USE_UPNP=1 STATIC=1 USE_O3=1
+```
 ### Building for windows
 
 // This section isn't completed yet.
