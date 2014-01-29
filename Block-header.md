@@ -1,0 +1,12 @@
+Block header is a metadata structure which is used to link blocks in the blockchain. Each block header is required to satisfy the claimed proof.
+
+Block header has a size of 80 bytes and consists of 6 fields:
+
+ Field | Type | Size, bytes | Description 
+-------|------|-------------|------------
+nVersion | unsigned int | 4 | Block header version
+hashPrevBlock | unsigned char[] | 32 | Previous block hash, used to link block headers into [list](http://en.wikipedia.org/wiki/Linked_list)
+hashMerkleRoot | unsigned char[] | 32 | [Merkle tree](http://en.wikipedia.org/wiki/Merkle_tree) hash, used to link block header with block contents
+nTime | unsigned int | 4 | Block header unix timestamp
+nBits | unsigned int | 4 | Compact representation of claimed proof difficulty
+nNonce | unsigned int | 4 | Attempts counter for [[proof-of-work]]
