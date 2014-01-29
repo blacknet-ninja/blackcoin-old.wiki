@@ -1,4 +1,4 @@
-Mining is a term referring to the generation of new blocks for Novacoin blockchain. It's required to provide confirmations for transactions and protect a history of operations.
+Mining is a term referring to the generation of new blocks for Novacoin blockchain. It's required to provide confirmations for transactions and to protect the history of operations.
 
 ### How is it supposed to work?
 All miners have a copy of every unconfirmed valid transaction in own transactions pool. Normally mining process is performed in the four stages:
