@@ -2,11 +2,11 @@ The transactions history is permanently recorded in the network through items ca
 
 ### Block structure
 
-Field | Description | sizeof
+Field | sizeof | Description
 ------|-------------|---------
-Magic number | Always 0xE5E9E8E4 |4
-Block size | Number of bytes following up to end of block | 4
-Block header | Consists of [[6 items|Block header]] | 80
-Transactions count | Variable integer (VarInt) | 1 - 9
-Transactions set | List of [[transactions|transaction]] | Transactions size
-Header signature | Signature for [[proof-of-stake]] is placed here. |  <= 72
+Magic number |4 | Always 0xE5E9E8E4
+Block size | 4 | Number of bytes following up to end of block
+Block header | 80 | Consists of [[6 items|Block header]]
+Transactions count | 1 - 9 | Variable integer (VarInt)
+Transactions set | Transactions size | List of [[transactions|transaction]]
+Header signature |  <= 72 | Signature for [[proof-of-stake]] is placed here.
