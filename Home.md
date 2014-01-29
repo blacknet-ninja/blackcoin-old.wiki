@@ -1,6 +1,13 @@
 Welcome to the novacoin wiki!
 
-### [[FAQ]]
-### [[Installation and building]]
-### [[Sample configuration]]
-### [[Upgrading]]
+### Network basics
+
+#### [[FAQ]]
+#### [[Mining and blockchain]]
+
+
+### Client software related pages
+
+#### [[Installation and building]]
+#### [[Sample configuration]]
+#### [[Upgrading]]
