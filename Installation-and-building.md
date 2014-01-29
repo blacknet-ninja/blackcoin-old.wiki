@@ -35,17 +35,22 @@ RPM distros:
 
 If you prefer to compile your own binaries then you need development packages:
 
-> sudo apt-get install qt4-qmake libqt4-dev build-essential libboost-dev libboost-system-dev 
+```
+ sudo apt-get install qt4-qmake libqt4-dev build-essential libboost-dev libboost-system-dev 
     libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev 
     libssl-dev libdb++-dev libminiupnpc-dev
-
+```
 And git as well, of course:
 
-> sudo apt-get install git
+```
+ sudo apt-get install git
+```
 
 After installation completed you can clone Novacoin repository
 
-> git clone https://github.com/novacoin-project/novacoin.git
+```
+ git clone https://github.com/novacoin-project/novacoin.git
+```
 
 and finally, build your client
 
