@@ -17,7 +17,7 @@ Difficulty 1.0 is represented by
 At difficulty 360 we need ~ ```360 * 4294967297``` = ```1546188226920``` attempts. If you have 1 MH/s or 1000000 hashes per second then you will be able to scan such amount of hashes within ```1546188226920 / 1000000``` = ```1546188``` seconds or ```1546188 / 86400``` = ```17,89``` days.
 
 #### How does it work?
-Each [[block header]] represented by structure of 6  fields, a most of this fields could be varied pretty freely.
+Each [[block header]] represented by structure of 6  fields, a some of this fields could be varied pretty freely.
 
  Field | Type | sizeof | Requirements
 -------|------|-------------|------|------ 
