@@ -37,3 +37,17 @@ Inputs array | TxIn[] | inputs set size | Inputs array or coinbase property
 Outputs count | variable int | 1 - 9 | -
 Outputs array | TxOut[] | outputs set size | Array of output structures
 Lock time  | unsigned int | 4 | block height or timestamp when transaction is final
+
+##### Input format
+
+Field | Type           | sizeof | Description
+------|----------------|--------|---------------------------
+txid  | unsigned char[]|   8    | ID of previous transaction
+n     | unsigned int   |   4    | Number indexing an output of the to-be-consumed transaction 
+scriptSigLength | variable int | 1-9 | scriptSig length
+scriptSig       | unsigned char[] | - | signatures for the scriptPubKey
+nSequence       | unsigned int    | 4 | Transaction variant number, irrelevant if nLockTime isn't specified. 0xffffffff by default, see [this link](http://bitcoin.stackexchange.com/questions/2025/what-is-txins-sequence) for a detailed explanation.
+
+
+##### Output format
+
