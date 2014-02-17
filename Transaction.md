@@ -36,7 +36,7 @@ An input is a reference to an output in a different transaction. Multiple inputs
 
 Field | Type           | sizeof | Description
 ------|:--------------:|:------:|---------------------------
-txid  | unsigned char[]|   8    | ID of previous transaction
+txid  | unsigned char[]|   32    | ID of previous transaction
 n     | unsigned int   |   4    | Number indexing an output of the to-be-consumed transaction 
 scriptSigLength | variable int | 1-9 | scriptSig length
 scriptSig       | unsigned char[] | - | first half of script, signatures for the scriptPubKey
@@ -49,7 +49,7 @@ An output contains instructions for sending novacoins. Value is the number of Sa
 
 Field              | Type             | sizeof | Description
 -------------------|:----------------:|:------:|--------------------------------------------------
-nValue             | unsigned long int|   64   | the number of Satoshis(NVC/10^6) to be transfered
+nValue             | unsigned long int|   8   | the number of Satoshis(NVC/10^6) to be transfered
 scriptPubKeyLength | variable int     |   1-9  | scriptPubKey length
 scriptPubKey       | unsigned char[]  |  -     | second half of script, spending instructions
 
