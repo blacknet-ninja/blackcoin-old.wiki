@@ -4,7 +4,7 @@ Novacoin uses the mixed [[Coin-Age]]/[[CoinDayWeight]] approach to provide proof
 
 ### How it's supposed to work?
 
-It's performed through scanning all available inputs in order to find lucky one which satisfies this condition:
+It's performed through scanning all available inputs in order to find lucky one that satisfies following condition:
 
 ```
 SHA256(SHA256(KERNEL)) < CoinDayWeight *  NetworkTarget
