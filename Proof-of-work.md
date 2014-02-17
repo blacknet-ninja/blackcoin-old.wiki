@@ -19,13 +19,13 @@ At difficulty 360 we need ~ ```360 * 4294967297``` = ```1546188226920``` attempt
 #### How does it work?
 Each [[block header]] represented by structure of 6  fields, a some of this fields could be varied pretty freely.
 
- Field | Type | sizeof | Requirements
--------|------|-------------|------|------ 
-nVersion | unsigned int | 4 | Shouldn't be modified manually.
-hashPrevBlock | unsigned char[] | 32 | Shouldn't be modified manually.
+ Field   | Type         | sizeof      | Requirements
+---------|:------------:|:-----------:|------------ 
+nVersion       | unsigned int    | 4           | Shouldn't be modified manually.
+hashPrevBlock  | unsigned char[] | 32 | Shouldn't be modified manually.
 hashMerkleRoot | unsigned char[] | 32 | It's a [merkle tree](http://en.wikipedia.org/wiki/Merkle_tree) hash. Could be modified through modification, addition or removal of transactions.
-nTime | unsigned int | 4 | Can be updated manually to any value from [max tx timestamp, time() + 3600] interval.
-nBits | unsigned int | 4 | Shouldn't be updated manually
-nNonce | unsigned int | 4 | Attempts counter for [[proof-of-work]]. You need to update this field for every new hashing attempt.
+nTime          | unsigned int    | 4  | Can be updated manually to any value from [max tx timestamp, time() + 3600] interval.
+nBits          | unsigned int    | 4  | Shouldn't be updated manually
+nNonce         | unsigned int    | 4  | Attempts counter for [[proof-of-work]]. You need to update this field for every new hashing attempt.
 
 The hashing result of a valid proof-of-work value must be lower than current target. Miner tries to find this suitable solution by scanning all possible nNonce values (from 0 to UINT_MAX). In case of overflow the new coinbase transaction will be created. This allows miner to replace a value of new merkle tree hash with a new one and start nNonce scanning from zero again. Adjustment of timestamp is also possible.
