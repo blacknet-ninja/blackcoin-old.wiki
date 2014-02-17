@@ -102,7 +102,7 @@ scriptSig: (empty)
 
 ##### Non-standard scripts
 
-###### Anyone-can-spend
+Anyone-can-spend:
 
 ```
 scriptPubKey: (empty)
