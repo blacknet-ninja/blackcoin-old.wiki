@@ -13,11 +13,12 @@ This transactions are used to reward the [[proof-of-work]] miners. Proof-of-stak
 #### Coinstake
 This transactions are used to provide a suitable proof for [[proof-of-stake]] block header. This type is  similar to user transactions, but with some differences.
 
+* First output must be empty;
 * First input of this transaction is required to satisfy a current proof-of-stake difficulty. 
 * It's allowed to generate new coins through paying a negative fee.
 * A destination of the second output must be Pay-to-Pubkey (described later).
 
-##### General format of a transaction
+#### General format of a transaction
 
 Field | Type | sizeof | Description
 ------|------|--------|--------------
@@ -52,33 +53,59 @@ nValue             | unsigned long int|   64   | the number of Satoshis(NVC/10^6
 scriptPubKeyLength | variable int     |   1-9  | scriptPubKey length
 scriptPubKey       | unsigned char[]  |  -     | second half of script, spending instructions
 
-##### Destinations
+#### Destinations
 
 There are three destination types allowed for user and coinbase transactions:
 
 * Public key (Pay-to-Pubkey);
 * Public key hash (Pay-to-PubkeyHash);
 * Script hash (Pay-to-ScriptHash);
-* NULL destination;
+* Empty destination;
 * Non-standard script.
 
-###### Pay-to-Pubkey
+##### Pay-to-Pubkey
 
 ```
 scriptPubKey: [pubKey] OP_CHECKSIG
 scriptSig: [sig]
 ```
 
-###### Pay-to-PubkeyHash
+##### Pay-to-PubkeyHash
 
 ```
 scriptPubKey: OP_DUP OP_HASH160 [pubKeyHash] OP_EQUALVERIFY OP_CHECKSIG
 scriptSig: [sig] [pubKey]
 ```
 
-###### Pay-to-ScriptHash
+##### Pay-to-ScriptHash
+
+Send to script hash:
+
+```
+scriptPubKey: OP_HASH160 [20-byte-hash of {[pubkey] OP_CHECKSIG} ] OP_EQUAL
+scriptSig: <depending on inputs type>
+```
+
+Redeem example:
 
 ```
 scriptPubKey: OP_HASH160 [20-byte-hash of {[pubkey] OP_CHECKSIG} ] OP_EQUAL
 scriptSig: [signature] {[pubkey] OP_CHECKSIG}
 ```
+
+##### Empty destinations
+
+```
+scriptPubKey: (empty)
+scriptSig: (empty)
+```
+
+##### Non-standard scripts
+
+###### Anyone-can-spend
+
+```
+scriptPubKey: (empty)
+scriptSig: OP_TRUE
+```
+
