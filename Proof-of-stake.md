@@ -15,7 +15,7 @@ Miner has to find a SHA256 hash that is under the target value. Target is derive
 ### Kernel structure
 
 Field          | Type              | sizeof | Description
----------------|-------------------|--------|-------------
+---------------|:-----------------:|:------:|-------------
 nStakeModifier | unsigned long int | 8      | Deterministic [[modifier|Stake modifier]], scrambles computation to make it very difficult to precompute future proof-of-stake at the time of the coin's confirmation.
 nTimeBlockFrom | unsigned int      | 4      | Timestamp for block which provided previous transaction, prevent nodes from guessing a good timestamp to generate transaction for future advantage.
 nTxPrevOffset  | unsigned int      | 4      | Offset of previous transaction inside the block, used to reduce the chance of nodes generating kernel coinstake at the same time.
