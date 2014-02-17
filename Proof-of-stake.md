@@ -10,7 +10,7 @@ It's performed through scanning all available inputs in order to find lucky one 
 SHA256(SHA256(KERNEL)) < CoinDayWeight *  NetworkTarget
 ```
 
-Miner has to find a SHA256 hash that is under the target value. Target is calculated using CoinDayWeight and network target.
+Miner has to find a SHA256 hash that is under the target value. Target is derived from network target using CoinDayWeight parameter.
 
 ### Kernel structure
 
