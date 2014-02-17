@@ -21,7 +21,7 @@ This transactions are used to provide a suitable proof for [[proof-of-stake]] bl
 #### General format of a transaction
 
 Field | Type | sizeof | Description
-------|------|--------|--------------
+------|:----:|:------:|--------------
 Version | unsigned int | 4 | Currently 1
 Timestamp | unsigned int | 4 | Transaction timestamp
 Inputs count | variable int | 1 - 9 | -
@@ -35,7 +35,7 @@ Lock time  | unsigned int | 4 | block height or timestamp when transaction is fi
 An input is a reference to an output in a different transaction. Multiple inputs are often listed in a transaction. The values of the referenced outputs are added up, and the total is usable in the outputs of this transaction. 
 
 Field | Type           | sizeof | Description
-------|----------------|--------|---------------------------
+------|:--------------:|:------:|---------------------------
 txid  | unsigned char[]|   8    | ID of previous transaction
 n     | unsigned int   |   4    | Number indexing an output of the to-be-consumed transaction 
 scriptSigLength | variable int | 1-9 | scriptSig length
@@ -48,7 +48,7 @@ nSequence       | unsigned int    | 4 | Transaction variant number, irrelevant i
 An output contains instructions for sending novacoins. Value is the number of Satoshi (1 NVC = 1,000,000 Satoshi) that this output will be worth when claimed. 
 
 Field              | Type             | sizeof | Description
--------------------|------------------|--------|--------------------------------------------------
+-------------------|:----------------:|:------:|--------------------------------------------------
 nValue             | unsigned long int|   64   | the number of Satoshis(NVC/10^6) to be transfered
 scriptPubKeyLength | variable int     |   1-9  | scriptPubKey length
 scriptPubKey       | unsigned char[]  |  -     | second half of script, spending instructions
