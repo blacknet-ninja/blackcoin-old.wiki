@@ -1,4 +1,4 @@
-CoinDayWeight is a parameter of proofhash target in the [[proof-of-stake]] system. It's similar to coin-age but age is calculated using 30-day offset and 90-day upper limit.
+CoinDayWeight is a parameter of proofhash target in the [[proof-of-stake]] system. It's similar to [[coin-age]] but age is calculated using 30-day offset and 90-day upper limit.
 
 Examples for 1 coin:
 
