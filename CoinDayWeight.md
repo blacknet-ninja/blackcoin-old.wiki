@@ -17,4 +17,4 @@ CoinDayWeight is a parameter of proofhash target in the [[proof-of-stake]] syste
 nBlockTarget = CoinDayWeight * nNetworkTarget
 ```
 
-Proof hash must satisfy nBlockTarget, so greater CoinDayWeight means higher probability for generation of proof-of-stake block.
+Proof hash must satisfy the nBlockTarget, so greater CoinDayWeight means higher probability for generation of proof-of-stake block.
