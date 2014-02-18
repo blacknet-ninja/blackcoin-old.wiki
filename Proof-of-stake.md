@@ -28,7 +28,7 @@ nTimeTx        | unsigned int      | 4      | Current timestamp
 
 #### How long will it take me to generate a proof-of-stake?
 
-Just like with [[proof-of-work]], mo-one can say exactly. But there is an estimation of how long it **might** take. Calculations are quite similar with proof-of-work, but instead of hash we have coin-day-second here. So, at difficulty 1.0 we need ~ ```4294967297``` coin-day-seconds to find a block.
+Just like with [[proof-of-work]], no-one can say exactly. But there is an estimation of how long it **might** take. Calculations are quite similar with proof-of-work, but instead of hash we have coin-day-second here. So, at difficulty 1.0 we need ~ ```4294967297``` coin-day-seconds to find a block.
 
 Probability of successful block generation during one day could be calculated from available [[CoinDayWeight]] using formula:
 
