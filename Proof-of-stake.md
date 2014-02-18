@@ -48,4 +48,4 @@ Sum | -   |       |        |        |         |         |
 Average block generation time could be calculated as:
 ```
 T = CoinDayWeight / (4294967297 * difficulty)
-```.
+```
