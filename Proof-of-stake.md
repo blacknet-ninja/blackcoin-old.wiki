@@ -10,21 +10,18 @@ It's performed through scanning all available inputs in order to find lucky one 
 SHA256(SHA256(KERNEL)) < CoinDayWeight *  NetworkTarget
 ```
 
-Miner has to find a SHA256 hash that is under the target value. Target is derived from network target using CoinDayWeight parameter. The proof is presented by kernel hash and header signature.
+Miner has to find a SHA256 hash that is under the target value. Target is derived from network target using [[CoinDayWeight]] parameter. The proof is presented by [[kernel]] hash and header [[signature|Proof signature]]. Each coinstake [[kernel]] represented by structure of 6 fields, a some of this fields could be varied pretty freely.
 
-#### Kernel structure
-Coinstake kernel it's a virtual structure which created during proof-of-stake block validation attempt. This structure exists in database and memory, but not on the network. The kernel parameters are described in the following table. 
-
-Field          | Type              | sizeof | Description
+Field          | Type              | sizeof | Requirements
 ---------------|:-----------------:|:------:|-------------
-nStakeModifier | unsigned long int | 8      | Deterministic [[modifier|Stake modifier]], scrambles computation to make it very difficult to precompute future proof-of-stake at the time of the coin's confirmation.
-nTimeBlockFrom | unsigned int      | 4      | Timestamp for block which provided previous transaction, prevent nodes from guessing a good timestamp to generate transaction for future advantage.
-nTxPrevOffset  | unsigned int      | 4      | Offset of previous transaction inside the block, used to reduce the chance of nodes generating kernel coinstake at the same time.
-nTxPrevTime    | unsigned int      | 4      | Timestamp of previous [[transaction]], used to reduce the chance of nodes generating coinstake kernel at the same time.
-nPrevoutNum    | unsigned int      | 4      | Output number of previous transaction, used to reduce the chance of nodes generating coinstake kernel at the same time.
-nTimeTx        | unsigned int      | 4      | Current timestamp
+nStakeModifier | unsigned long int | 8      | Shouldn't be modified manually.
+nTimeBlockFrom | unsigned int      | 4      | Timestamp for block which provided previous transaction.
+nTxPrevOffset  | unsigned int      | 4      | Offset of previous transaction inside the block.
+nTxPrevTime    | unsigned int      | 4      | Timestamp of previous [[transaction]].
+nPrevoutNum    | unsigned int      | 4      | Output number of previous transaction.
+nTimeTx        | unsigned int      | 4      | Current timestamp.
 
-
+The hashing result of a valid proof-of-stake value must be lower than block target. Miner tries to find this suitable solution by scanning all available unspent inputs with suitable CoinDayWeight.
 
 #### How long will it take me to generate a proof-of-stake?
 
