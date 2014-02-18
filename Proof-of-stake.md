@@ -45,3 +45,8 @@ Sum | -   |       |        |        |         |         |
 10  |     |  0    | 0.0128 | 0.0257 | 0.0514  | 0.0771  |0.0771
 100 |     |  0    | 0.1285 | 0.257  | 0.514   | 0.771   |0.771
 
+Average block generation time could be calculated as:
+
+```
+T =  4294967297 * difficulty / CoinDayWeight
+```
