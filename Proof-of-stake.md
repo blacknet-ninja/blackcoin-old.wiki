@@ -51,7 +51,7 @@ Average block generation time could be calculated as:
 T =  4294967297 * difficulty / (CoinDayWeight * 86400)
 ```
 
- P  | Age | <= 30 | 45     | 60     | 90     |  120     | ∞
+ Days  | Age | <= 30 | 45     | 60     | 90     |  120     | ∞
 ----|:---:|:-----:|:------:|:------:|:------:|:--------:|:--
 Sum | -   |       |        |        |         |         |
 1   |     |  ∞    | 778.2  | 389.1  | 194.55  | 129.7   | 129.7
