@@ -55,3 +55,8 @@ Sum | -   |       |        |        |         |         |
 10  |     |  ∞    | 77.82  | 38.91  | 19.46   | 12.97   | 12.97
 100 |     |  ∞    | 7.78   | 3.89   | 1.95    | 1.3     | 1.3
 
+#### When can I start generating proof-of-stake blocks?
+
+If you have balance then novacoind would automatically try to generate proof hashes for you. If you find a stake the reward is calculated using current proof-of-stake [[difficulty]] and [[coin-days|coin-day]] amount consumed. The reward amount is added to your stake amount and is shown together in the "stake" field of getinfo output.
+
+Because stake is withheld from spending for 520 blocks, if you do need to keep your balance around to be spent soon we provided a configuration option "reservebalance" to help you keep your balance from being used by stake. You can add a line "reservebalance=10000" to novacoin.conf and restart your novacoind. This way novacoind would try to keep your balance above 10000 coins when generating stakes.
