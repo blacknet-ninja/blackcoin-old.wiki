@@ -35,3 +35,12 @@ nBits          | unsigned int    | 4  | Shouldn't be updated manually
 nNonce         | unsigned int    | 4  | Attempts counter for [[proof-of-work]]. You need to update this field for every new hashing attempt.
 
 The hashing result of a valid proof-of-work value must be lower than current target. Miner tries to find this suitable solution by scanning all possible nNonce values (from 0 to UINT_MAX). In case of overflow the new coinbase transaction will be created. This allows miner to replace a value of new merkle tree hash with a new one and start nNonce scanning from zero again. Adjustment of timestamp is also possible.
+
+#### What about rewards?
+
+Block reward can be calculated using formula
+```
+nBlockReward = 100 / (nMaxTarget / nCurrentTarget) ^ (1/6)
+```
+This means, that reward starts from 100 coins and cut in a half every 64x multiply of difficulty.
+
