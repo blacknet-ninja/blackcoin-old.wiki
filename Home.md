@@ -4,6 +4,8 @@ Welcome to the novacoin wiki!
 
 * [[FAQ]]
 * [[Mining and blockchain]]
+* [[Proof-of-Stake]]
+* [[Proof-of-Work]]
 
 
 ### Client software related pages
