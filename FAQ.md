@@ -11,23 +11,6 @@ We can say definitely, that:
 * NovaCoin has separated target limits for proof-of-work and proof-of-stake.
 * NovaCoin has no proof-of-work block signatures.
 
-### What could you say about NovaCoin emission model?
-
-It’s quite simple. There are two types of blocks, [[proof-of-work]] and [[proof-of-stake]]. Each makes contribution into existent coins volume.
-
-##### Proof-of-work
-Block reward can be calculated using formula 
-```
-nBlockReward = 100 / (nMaxTarget / nCurrentTarget) ^ (1/6)
-```
-This means, that reward starts from 100 coins and cut in a half every 64x multiply of difficulty.
-##### Proof-of-stake 
-Block reward is based on CoinAge parameter and Proof-of-Stake difficulty. Interest can be calculated using formula 
-```
-nRewardCoinYear = 1 / (nMaxPoSTarget / nCurrentPoSTarget) ^ (1/3)
-```
-In other words, the interest starts from 100% per year and cut a half every 8x multiply of difficulty.
-
 ### What’s proof-of-stake?
 
 Proof-of-stake is term referring to the use of currency itself (ownership) to achieve certain goals. In NovaCoin [[proof-of-stake]] is used to provide minting and transaction processing on a par with [[proof-of-work]]. 
