@@ -27,12 +27,6 @@ Currently proof-of-work remains the most practical way of providing initial mint
 
 We don't need it, actually. It’s main purpose is provide additional protection for the network during the initial growth period and help ensure a smooth upgrade path if critical vulnerability is found. We are confident that central checkpointing can now be gradually weakened and eventually removed to achieve similar decentralization level of Bitcoin as the Novacoin network matures. Users are able to ignore broadcasted checkpointing by using -cppolicy option, if they wish.
 
-### When can I start generating proof-of-stake blocks?
-
-If you have balance then novacoind would automatically try to generate stake for you. If you find a stake the reward is calculated using current proof-of-stake [[difficulty]] and [[coin-years|coin-year]] amount consumed. The reward amount is added to your stake amount and is shown together in the "stake" field of getinfo output.
-
-Because stake is withheld from spending for 520 blocks, if you do need to keep your balance around to be spent soon we provided a configuration option "reservebalance" to help you keep your balance from being used by stake. You can add a line "reservebalance=10000" to novacoin.conf and restart your novacoind. This way novacoind would try to keep your balance above 10000 coins when generating stakes.
-
 ### Can I use encrypted wallet?
 
 Yes. Encrypted wallet is supported but there is some difference from Bitcoin. If you use an encrypted wallet you would have to unlock the wallet in order to mint blocks. For user security we added an option to the walletpassphrase RPC command to mint block only. In this unlocked wallet mode, one cannot send transaction through RPC command thus providing additional security to the wallet if hacker gains access via RPC.
