@@ -40,7 +40,7 @@ The hashing result of a valid proof-of-work value must be lower than current tar
 
 Block reward can be calculated using formula
 ```
-nBlockReward = 100 / (nMaxTarget / nCurrentTarget) ^ (1/6)
+nBlockReward = 100 / (diffuculty / 0,000244) ^ (1/6)
 ```
 This means, that reward starts from 100 coins and cut in a half every 64x multiply of difficulty.
 
