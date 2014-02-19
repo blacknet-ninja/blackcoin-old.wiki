@@ -60,3 +60,12 @@ Sum | -   |       |        |        |         |         |
 If you have balance then novacoind would automatically try to generate proof hashes for you. If you find a stake the reward is calculated using current proof-of-stake [[difficulty]] and [[coin-age]] amount consumed. The reward amount is added to your stake amount and is shown together in the "stake" field of getinfo output.
 
 Because stake is withheld from spending for 520 blocks, if you do need to keep your balance around to be spent soon we provided a configuration option "reservebalance" to help you keep your balance from being used by stake. You can add a line "reservebalance=10000" to novacoin.conf and restart your novacoind. This way novacoind would try to keep your balance above 10000 coins when generating stakes.
+
+#### What about rewards?
+
+Block reward is based on [[Coin-Age]] parameter and proof-of-stake [[difficulty]]. A reward can be calculated using formula 
+
+```
+nProofReward = min(10, CoinAge / 3650 * (difficulty / 0.03125) ^ (1/3))
+```
+In other words, a reward is limited by 10 coins value, starts from 1 coin per Coin-Year and cut a half every 8x multiply of difficulty. 
