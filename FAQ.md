@@ -15,6 +15,11 @@ We can say definitely, that:
 
 Proof-of-stake is term referring to the use of currency itself (ownership) to achieve certain goals. In NovaCoin [[proof-of-stake]] is used to provide minting and transaction processing on a par with [[proof-of-work]]. 
 
+### What about premine?
+
+https://bitcointalk.org/index.php?topic=217110.msg2298533#msg2298533
+
+
 ### How is it energy-efficient when there is still mining?
 
 The energy efficiency we refer to is long-term energy efficiency, as in long term we do not require the use of energy to sustain the network.
