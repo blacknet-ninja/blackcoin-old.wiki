@@ -16,15 +16,15 @@ Please note that the following example isn't purposed for production use. It was
 #upnp=1
 
 ##############################################################
-##            Quick Primer on addnode vs connect            ##
-##  Let's say for instance you use addnode=4.2.2.4          ##
-##  addnode will connect you to and tell you about the      ##
-##    nodes connected to 4.2.2.4.  In addition it will tell ##
+##           Quick Primer on addnode vs connect             ##
+## Let's say for instance you use addnode=193.23.181.148    ##
+## addnode will connect you to and tell you about the nodes ##
+## connected to 193.23.181.148. In addition it will tell    ##
 ##    the other nodes connected to it that you exist so     ##
 ##    they can connect to you.                              ##
 ##  connect will not do the above when you 'connect' to it. ##
-##    It will *only* connect you to 4.2.2.4 and no one else.##
-##                                                          ##
+##    It will *only* connect you to 193.23.181.148 and      ##
+##  no one else.                                            ##
 ##  So if you're behind a firewall, or have other problems  ##
 ##  finding nodes, add some using 'addnode'.                ##
 ##                                                          ##
@@ -39,13 +39,13 @@ Please note that the following example isn't purposed for production use. It was
 ##############################################################
 
 # Use as many addnode= settings as you like to connect to specific peers
-#addnode=69.164.218.197
-#addnode=10.0.0.2:7777
+#addnode=193.23.181.148
+#addnode=91.235.143.61:7777
 
 # ... or use as many connect= settings as you like to connect ONLY
 # to specific peers:
-#connect=69.164.218.197
-#connect=10.0.0.1:7777
+#connect=193.23.181.148
+#connect=91.235.143.61:7777
 
 # Maximum number of inbound+outbound connections.
 #maxconnections=
