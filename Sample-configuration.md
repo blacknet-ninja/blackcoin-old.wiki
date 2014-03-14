@@ -96,4 +96,10 @@ Please note that the following example isn't purposed for production use. It was
 
 # Checkpoints policy (possible values are strict and advisory)
 #cppolicy=strict
+
+# Require a confirmations for change (disabled by default)
+#confchange=0
+
+# Enforce transaction scripts to use canonical PUSH operators
+enforcecanonical=1
 ```
