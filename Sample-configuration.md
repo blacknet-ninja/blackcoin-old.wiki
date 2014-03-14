@@ -93,4 +93,7 @@ Please note that the following example isn't purposed for production use. It was
 
 # Wallet file name
 #wallet=wallet.dat
+
+# Checkpoints policy (possible values are strict and advisory)
+#cppolicy=strict
 ```
