@@ -87,4 +87,10 @@ Please note that the following example isn't purposed for production use. It was
 # Pre-generate this many public/private key pairs, so wallet backups will be valid for
 # both prior transactions and several dozen future transactions.
 #keypool=100
+
+# Data directory path, your keys store, copy of blockchain and unspent outputs index are stored here.
+#datadir=D:\NovaCoin
+
+# Wallet file name
+#wallet=wallet.dat
 ```
