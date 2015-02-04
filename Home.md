@@ -1,15 +1,3 @@
-Welcome to the novacoin wiki!
+Welcome to Blackcoin!
 
-### Network basics
-
-* [[FAQ]]
-* [[Mining and blockchain]]
-* [[Proof-of-Stake]]
-* [[Proof-of-Work]]
-
-
-### Client software related pages
-
-* [[Installation and building]]
-* [[Sample configuration]]
-* [[Upgrading]]
+For more information on this software, please see the more active FAQ on the blackcoin subreddit.
